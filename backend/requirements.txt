@@ -1,0 +1,10 @@
+flask
+flask-cors
+flask-jwt-extended
+flask-pymongo
+python-dotenv
+stripe
+dnspython
+reportlab
+email-validator
+werkzeug
